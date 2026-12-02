@@ -41,7 +41,7 @@ N_CERCATI = 5
 QC_JSON = os.path.join(REPO, 'logs', 'pseo_batch17_qc.json')
 
 
-def ollama_call(prompt, max_tokens=1100, retries=3):
+def ollama_call(prompt, max_tokens=2400, retries=3):
     last = ''
     for attempt in range(retries):
         try:
@@ -51,7 +51,7 @@ def ollama_call(prompt, max_tokens=1100, retries=3):
                                               "temperature": 0.7}})
             req = urllib.request.Request(f"{OLLAMA_URL}/api/generate",
                 data=payload.encode(), headers={"Content-Type": "application/json"})
-            with urllib.request.urlopen(req, timeout=900) as r:
+            with urllib.request.urlopen(req, timeout=1500) as r:
                 result = json.load(r)
             last = result.get('response', '')
             if len(last) >= 300:

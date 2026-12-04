@@ -167,7 +167,11 @@ def generate_oss(conn, out_dir, limit=5):
     for slug, name, repo, stars, license, desc in rows:
         prompt = PROMPT_OSS.format(
             tool_name=name,
-            repo_1=repo, desc_1=desc, license_1=license
+            repo_1=repo, desc_1=desc, license_1=license,
+            # il template PROMPT_OSS ha placeholder 2°/3° alternativa ma il
+            # query restituisce solo 1 repo per tool: si riempie con "(n/d)"
+            repo_2='(n/d)', desc_2='(n/d)', license_2='(n/d)',
+            repo_3='(n/d)', desc_3='(n/d)', license_3='(n/d)'
         )
         print(f"  → Generando: {slug} (tool: {name})")
         content = ollama_generate(prompt)

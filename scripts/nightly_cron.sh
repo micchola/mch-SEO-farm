@@ -15,7 +15,9 @@ python3 scripts/generate_content.py --type comparison --limit 5 2>&1
 cp -r content/oss/* apps/seo-farm/content/oss/ 2>/dev/null || true
 cp -r content/settore/* apps/seo-farm/content/settore/ 2>/dev/null || true
 cp -r content/confronto/* apps/seo-farm/content/confronto/ 2>/dev/null || true
+# rigenera il sitemap.xml dalla content/ corrente (incluse le pagine nuove della notte)
+python3 scripts/regen_sitemap.py || { echo "[cron] sitemap regen FAILED (proseguo)" | tee -a "$BASE/logs/cron-$(date +%Y%m%d).log"; }
 cd "$BASE/apps/seo-farm" && npm run build 2>&1
 cd "$BASE"
-git add content/ apps/seo-farm/content/ apps/seo-farm/dist/
+git add content/ apps/seo-farm/content/ apps/seo-farm/public/ apps/seo-farm/dist/
 git diff --cached --quiet || { git commit -m "pSEO: content refresh $(date +'%Y-%m-%d %H:%M')" && git push origin main; }

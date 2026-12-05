@@ -91,10 +91,22 @@ def seed_tools(conn):
 
 
 def fetch_oss_alternatives(conn, limit=30):
-    """Cerca su GitHub API le OSS alternatives per i tool seedati."""
+    """Cerca su GitHub API le OSS alternatives per i tool seedati.
+    Skip i tool che hanno già ≥5 alternative in DB (evita rate-limit 403)."""
     cur = conn.cursor()
     tools = cur.execute("SELECT id, name, slug FROM tools LIMIT ?", (limit,)).fetchall()
+    fetched = skipped = 0
+
     for tid, name, slug in tools:
+        # Check quanti alternative già in DB
+        existing = cur.execute(
+            "SELECT COUNT(*) FROM oss_alternatives WHERE saas_tool_id=?", (tid,)
+        ).fetchone()[0]
+        if existing >= 5:
+            print(f"  ⏭️  {name}: già {existing} alternative (skip)")
+            skipped += 1
+            continue
+
         # Cerca su GitHub "open source alternative to {name}"
         query = f"open source alternative to {name}"
         api_url = (
@@ -105,6 +117,7 @@ def fetch_oss_alternatives(conn, limit=30):
             req = urllib.request.Request(api_url, headers={"User-Agent": "mch-pseo/1.0"})
             with urllib.request.urlopen(req, timeout=15) as resp:
                 data = json.load(resp)
+            new_count = 0
             for repo in data.get('items', []):
                 cur.execute("""
                     INSERT OR IGNORE INTO oss_alternatives
@@ -119,11 +132,16 @@ def fetch_oss_alternatives(conn, limit=30):
                     repo.get('description', '')[:200],
                     repo.get('pushed_at', ''),
                 ))
+                new_count += 1
             conn.commit()
-            print(f"  → {name}: {len(data.get('items', []))} alternative trovate")
+            fetched += 1
+            print(f"  → {name}: +{new_count} nuove (totali {existing + new_count})")
         except Exception as e:
-            print(f"  ⚠ {name}: {e}")
+            fetched += 1
+            print(f"  ⚠ {name}: {e} (attuali: {existing})")
         time.sleep(2)  # rate limit GitHub
+
+    print(f"  📊 OSS alternatives: {fetched} fetchati, {skipped} skip (già coperti)")
 
 
 def seed_comparisons(conn):

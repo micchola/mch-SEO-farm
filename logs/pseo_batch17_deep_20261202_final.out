@@ -1,0 +1,19 @@
+🚀 Deep pSEO batch17 — qwen3:8b-q4_K_M — 8 candidati, genero finché non ne ho 5 OK
+   → fatturazione-studi-legali
+   → preventivi-ristoranti
+   → preventivi-parrucchieri
+   → fatturazione-veterinari
+   → preventivi-studi-legali
+   → fatturazione-agenzie-immobiliari
+   → fidelizzazione-idraulici
+   → crm-studi-dentistici
+  [1/8] fatturazione-studi-legali ✅ (718s, 976 parole, 6,830 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+  [2/8] preventivi-ristoranti ✅ (758s, 1050 parole, 7,128 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+  [3/8] preventivi-parrucchieri ✅ (699s, 955 parole, 6,677 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+  [4/8] fatturazione-veterinari ✅ (661s, 819 parole, 5,966 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+  [5/8] preventivi-studi-legali ✅ (755s, 1013 parole, 6,981 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+
+📊 Deep pSEO batch17: 5 OK, 0 QC-fail, 0 overwrote (target 5)
+   → /home/impact/mch/seo-farm/content/settore (+ sync su /home/impact/mch/seo-farm/apps/seo-farm/content/settore)
+   → QC report: /home/impact/mch/seo-farm/logs/pseo_batch17_qc.json
+EXIT=0

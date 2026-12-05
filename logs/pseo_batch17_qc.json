@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-03 00:49",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "fatturazione-studi-legali",
+      "status": "ok",
+      "seconds": 717.8,
+      "words": 976,
+      "chars": 6830,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "preventivi-ristoranti",
+      "status": "ok",
+      "seconds": 757.8,
+      "words": 1050,
+      "chars": 7128,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "preventivi-parrucchieri",
+      "status": "ok",
+      "seconds": 699.4,
+      "words": 955,
+      "chars": 6677,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fatturazione-veterinari",
+      "status": "ok",
+      "seconds": 661.4,
+      "words": 819,
+      "chars": 5966,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "preventivi-studi-legali",
+      "status": "ok",
+      "seconds": 754.7,
+      "words": 1013,
+      "chars": 6981,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

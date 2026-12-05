@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""MCH pSEO — 18:00 afternoon prep batch12 (07/11): 5 nuovi articoli pSEO settoriali.
+"""MCH pSEO — Deep night batch12 (07/11): 5 nuovi articoli pSEO settoriali.
 Candidati = keyword a volume (categoria x settore) NON presenti nei 93 slug di
-content/settore (verificato 07/11). Ollama qwen3:8b-q4_K_M (think off,
+content/settore (verificato 07/11). La deep night riutilizza gli slot backup:
+i 5 primari sono gia' andati nel run 18:00, quindi stasera entrano i backup.
+Ollama qwen3:8b-q4_K_M (think off,
 num_ctx 4096 / 3000 tokens / timeout 1500s — tuning anti-timeout CPU N95).
 QC gate (parole>=400, h2>=3, tabella, FAQ) + QC-warn.
 Sincronizza content/settore -> apps/seo-farm/content/settore.

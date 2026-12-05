@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-11-30 23:36",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "fatturazione-ristoranti",
+      "status": "ok",
+      "seconds": 691.3,
+      "words": 910,
+      "chars": 6797,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fatturazione-parrucchieri",
+      "status": "ok",
+      "seconds": 851.1,
+      "words": 1104,
+      "chars": 7732,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fatturazione-palestre",
+      "status": "ok",
+      "seconds": 708.1,
+      "words": 884,
+      "chars": 6895,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "preventivi-fisioterapisti",
+      "status": "ok",
+      "seconds": 772.3,
+      "words": 1023,
+      "chars": 7439,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "preventivi-pizzerie",
+      "status": "ok",
+      "seconds": 768.2,
+      "words": 1031,
+      "chars": 7457,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

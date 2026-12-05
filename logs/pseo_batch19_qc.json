@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-03 23:27",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "fatturazione-agenzie-immobiliari",
+      "status": "ok",
+      "seconds": 669.6,
+      "words": 830,
+      "chars": 5877,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fidelizzazione-idraulici",
+      "status": "ok",
+      "seconds": 789.1,
+      "words": 1032,
+      "chars": 7281,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "crm-studi-dentistici",
+      "status": "ok",
+      "seconds": 837.8,
+      "words": 1085,
+      "chars": 7523,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "preventivi-farmacie",
+      "status": "ok",
+      "seconds": 833.5,
+      "words": 1095,
+      "chars": 7400,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fatturazione-barbieri",
+      "status": "ok",
+      "seconds": 698.7,
+      "words": 864,
+      "chars": 6079,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

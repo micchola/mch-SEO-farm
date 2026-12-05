@@ -2,7 +2,7 @@
 """
 MCH pSEO — Content Generator
 Genera articoli markdown usando Ollama (Qwen 3 8B locale).
-Output: content/oss-alternatives/{slug}.md
+Output: content/oss/{slug}.md
         content/sector-software/{category}-{sector}.md
         content/tool-comparisons/{slug}.md
 """
@@ -34,10 +34,16 @@ Breve descrizione (2-3 righe)
 - Contro: ...
 
 ### 2. {repo_2}
-(ditto)
+- Descrizione: {desc_2}
+- Licenza: {license_2}
+- Pro: ...
+- Contro: ...
 
 ### 3. {repo_3}
-(ditto)
+- Descrizione: {desc_3}
+- Licenza: {license_3}
+- Pro: ...
+- Contro: ...
 
 ## Confronto rapido
 Tabella markdown: Tool | Licenza | Lingua | Stars | Ultima release
@@ -133,7 +139,7 @@ Regole:
 """
 
 
-def ollama_generate(prompt, max_tokens=1500):
+def ollama_generate(prompt, max_tokens=2400):
     """Chiamata Ollama per generare il contenuto."""
     payload = json.dumps({
         "model": OLLAMA_MODEL,
@@ -152,34 +158,66 @@ def ollama_generate(prompt, max_tokens=1500):
 
 
 def generate_oss(conn, out_dir, limit=5):
-    """Genera articoli per le alternative OSS."""
+    """Genera articoli per le alternative OSS (top 3 per tool, skip se già esiste)."""
     cur = conn.cursor()
-    rows = cur.execute("""
-        SELECT t.slug, t.name, oa.repo_name, oa.stars, oa.license, oa.description
-        FROM tools t
-        JOIN oss_alternatives oa ON t.id = oa.saas_tool_id
-        GROUP BY t.id
-        ORDER BY t.name
-        LIMIT ?
-    """, (limit,)).fetchall()
+    tools = cur.execute("SELECT id, slug, name FROM tools ORDER BY name").fetchall()
 
     os.makedirs(out_dir, exist_ok=True)
-    for slug, name, repo, stars, license, desc in rows:
+    generated = 0
+    skipped_existing = 0
+    no_data = 0
+
+    for tid, slug, name in tools:
+        if generated >= limit:
+            break
+
+        path = os.path.join(out_dir, f"{slug}.md")
+        if os.path.exists(path):
+            print(f"  ⏭️  {slug}: già esiste → skip")
+            skipped_existing += 1
+            continue
+
+        alts = cur.execute("""
+            SELECT repo_name, MAX(stars) as stars,
+                   (SELECT license FROM oss_alternatives o2
+                    WHERE o2.saas_tool_id = o1.saas_tool_id
+                      AND o2.repo_name = o1.repo_name
+                    ORDER BY stars DESC LIMIT 1) as license,
+                   (SELECT description FROM oss_alternatives o2
+                    WHERE o2.saas_tool_id = o1.saas_tool_id
+                      AND o2.repo_name = o1.repo_name
+                    ORDER BY stars DESC LIMIT 1) as description
+            FROM oss_alternatives o1
+            WHERE saas_tool_id = ?
+            GROUP BY repo_name
+            ORDER BY MAX(stars) DESC
+            LIMIT 3
+        """, (tid,)).fetchall()
+
+        if not alts:
+            print(f"  ⚠️  {slug}: nessuna alternativa OSS in DB → skip")
+            no_data += 1
+            continue
+
+        while len(alts) < 3:
+            alts.append(('(n/d)', 0, '(n/d)', '(n/d)'))
+
+        a1, a2, a3 = alts[0], alts[1], alts[2]
         prompt = PROMPT_OSS.format(
             tool_name=name,
-            repo_1=repo, desc_1=desc, license_1=license,
-            # il template PROMPT_OSS ha placeholder 2°/3° alternativa ma il
-            # query restituisce solo 1 repo per tool: si riempie con "(n/d)"
-            repo_2='(n/d)', desc_2='(n/d)', license_2='(n/d)',
-            repo_3='(n/d)', desc_3='(n/d)', license_3='(n/d)'
+            repo_1=a1[0], desc_1=a1[3], license_1=a1[2],
+            repo_2=a2[0], desc_2=a2[3], license_2=a2[2],
+            repo_3=a3[0], desc_3=a3[3], license_3=a3[2],
         )
-        print(f"  → Generando: {slug} (tool: {name})")
+        print(f"  → Generando: {slug} (tool: {name}) top3: {a1[0]} ★{a1[1]}, {a2[0]} ★{a2[1]}, {a3[0]} ★{a3[1]}")
         content = ollama_generate(prompt)
-        path = os.path.join(out_dir, f"{slug}.md")
         with open(path, 'w') as f:
             f.write(content)
         print(f"  ✅ {path}")
+        generated += 1
         time.sleep(1)
+
+    print(f"  📊 OSS: {generated} nuovi, {skipped_existing} già esistenti, {no_data} senza dati")
 
 
 def generate_sectors(conn, out_dir, limit=5):
@@ -245,7 +283,7 @@ if __name__ == '__main__':
 
     if args.type in ('oss', 'all'):
         print("\n📦 Nicchia OSS...")
-        generate_oss(conn, os.path.join(base_out, 'oss-alternatives'), args.limit)
+        generate_oss(conn, os.path.join(base_out, 'oss'), args.limit)
 
     if args.type in ('sector', 'all'):
         print("\n🏢 Nicchia Settori...")

@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-05 19:10",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "crm-barbieri",
+      "status": "ok",
+      "seconds": 802.0,
+      "words": 982,
+      "chars": 6585,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fidelizzazione-pizzerie",
+      "status": "ok",
+      "seconds": 894.1,
+      "words": 1078,
+      "chars": 7603,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fatturazione-pasticcerie",
+      "status": "ok",
+      "seconds": 709.3,
+      "words": 831,
+      "chars": 6069,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fatturazione-pmi",
+      "status": "ok",
+      "seconds": 770.8,
+      "words": 932,
+      "chars": 6450,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fatturazione-officine-auto",
+      "status": "ok",
+      "seconds": 826.0,
+      "words": 952,
+      "chars": 6884,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

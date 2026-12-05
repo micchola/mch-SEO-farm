@@ -74,7 +74,8 @@ def qc_fatal(text):
         issues.append(f'h2={n_h2}')
     if '|' not in text:
         issues.append('no_table')
-    if 'FAQ' not in text and 'Domande' not in text:
+    low = text.lower()
+    if not any(m in low for m in ('faq', 'domande', 'q&a', 'frequently asked')):
         issues.append('no_faq')
     return issues
 
@@ -113,8 +114,14 @@ def main():
         slug = f'{category}-{sector}'
         path = os.path.join(SETTORE, f'{slug}.md')
         prompt = gb.PROMPT_SECTOR_V2.format(category=category, sector=sector)
+        prompt += ("\nRICORDO STRUTTURALE (obbligatorio, non saltare NESSUNA sezione della struttura sopra): "
+                   "devi includere ESATTAMENTE questi H2 in quest'ordine: "
+                   "'## Come scegliere' (3 criteri), '## I 10 tool' (10 tool reali con prezzi/pro/contro), "
+                   "'## Tabella confronto' (tabella markdown a 4 colonne), "
+                   "'## Il nostro consiglio', '## FAQ' (3 domande in grassetto con risposta). "
+                   "Chiudi con la riga di disclaimer.")
         t0 = time.time()
-        content = ollama_call(prompt, 1100, retries=3)
+        content = ollama_call(prompt, 2400, retries=3)
         elapsed = time.time() - t0
         fatal = qc_fatal(content)
         warns = qc_warn(content)

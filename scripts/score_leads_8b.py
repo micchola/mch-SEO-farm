@@ -22,6 +22,27 @@ OLLAMA_MODEL = os.environ.get('OLLAMA_MODEL', 'qwen3:8b-q4_K_M')
 N_PREDICT = int(os.environ.get('OLLAMA_NUM_PREDICT', '384'))
 N_SCORE = int(os.environ.get('N_SCORE', '24'))
 
+# FIX 2026-11-30: qwen3:8b restituiva classifica in parole (Alta/Media/Bassa).
+# Prompt rinforzato + normalizzazione deterministica per lettera.
+SCORE_PROMPT = lr.SCORE_PROMPT + (
+    "\nIMPORTANTE: il campo 'classifica' deve essere UNA SOLA lettera maiuscola "
+    "(A, B, C o D), mai una parola. Regola: A=punteggio>=80, B>=60, C>=40, D<40."
+)
+
+
+def norm_classifica(raw, punteggio):
+    """Lettera deterministica dal punteggio (soglie: A>=80, B>=60, C>=40, D<40).
+    Il modello a volte restituisce lettere incoerenti col punteggio (es. D a 55):
+    per coerenza DB la lettera e' sempre derivata dal numero."""
+    p = punteggio if isinstance(punteggio, int) else 0
+    if p >= 80:
+        return 'A'
+    if p >= 60:
+        return 'B'
+    if p >= 40:
+        return 'C'
+    return 'D'
+
 # Directory / fonti NON primarie (fonte secondaria -> lead "da verificare")
 NON_PRIMARY = {'paginegialle.it', 'yelp.it', 'tripadvisor.it', 'trustpilot.com',
                'facebook.com', 'instagram.com', 'openstreetmap.org', 'g.page'}
@@ -104,7 +125,7 @@ def main():
     scored = []
     n_prim = 0
     for i, lead in enumerate(target, 1):
-        d = ollama_json(lr.SCORE_PROMPT.format(
+        d = ollama_json(SCORE_PROMPT.format(
             name=lead.get('company_name', ''),
             settore=lead.get('settore', ''),
             website=lead.get('website', ''),
@@ -120,7 +141,7 @@ def main():
         lead['project'] = project
         if d:
             lead['punteggio'] = int(d.get('punteggio', 0) or 0)
-            lead['classifica'] = d.get('classifica', 'D')
+            lead['classifica'] = norm_classifica(d.get('classifica', ''), lead['punteggio'])
             lead['motivo_qualifica'] = d.get('motivo', '')
             lead['segnali_dolore'] = d.get('dolore', 'da verificare')
             # conserva il telefono concreto dello scrape se il campo contatto LLM non e' un telefono reale

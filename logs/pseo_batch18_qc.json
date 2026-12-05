@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-03 19:10",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "fatturazione-studi-medici",
+      "status": "ok",
+      "seconds": 800.6,
+      "words": 1018,
+      "chars": 7014,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fatturazione-studi-dentistici",
+      "status": "ok",
+      "seconds": 851.2,
+      "words": 1022,
+      "chars": 7223,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fatturazione-studi-commerciali",
+      "status": "ok",
+      "seconds": 750.9,
+      "words": 916,
+      "chars": 6573,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "preventivi-studi-medici",
+      "status": "ok",
+      "seconds": 798.3,
+      "words": 1026,
+      "chars": 7015,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "preventivi-studi-dentistici",
+      "status": "ok",
+      "seconds": 740.7,
+      "words": 909,
+      "chars": 6789,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

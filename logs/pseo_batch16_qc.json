@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-01 23:02",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "fatturazione-estetisti",
+      "status": "ok",
+      "seconds": 770.5,
+      "words": 1038,
+      "chars": 7040,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fatturazione-pizzerie",
+      "status": "ok",
+      "seconds": 768.6,
+      "words": 1009,
+      "chars": 7099,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "pos-pizzerie",
+      "status": "ok",
+      "seconds": 740.6,
+      "words": 1014,
+      "chars": 6900,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "preventivi-estetisti",
+      "status": "ok",
+      "seconds": 640.8,
+      "words": 850,
+      "chars": 6311,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fatturazione-bar",
+      "status": "ok",
+      "seconds": 709.1,
+      "words": 897,
+      "chars": 6853,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

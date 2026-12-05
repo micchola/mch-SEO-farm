@@ -1,0 +1,13 @@
+🚀 Deep pSEO batch17 — qwen3:8b-q4_K_M — 9 candidati, genero finché non ne ho 5 OK
+   → fatturazione-farmacie
+   → fatturazione-studi-legali
+   → preventivi-ristoranti
+   → preventivi-parrucchieri
+   → fatturazione-veterinari
+   → preventivi-studi-legali
+   → fatturazione-agenzie-immobiliari
+   → fidelizzazione-idraulici
+   → crm-studi-dentistici
+  [1/9] fatturazione-farmacie ⚠️ QC-fatal: ['h2=2', 'no_table', 'no_faq'] (386s) — NON scritto
+  [2/9] fatturazione-studi-legali ⚠️ QC-fatal: ['h2=2', 'no_table', 'no_faq'] (384s) — NON scritto
+  [3/9] preventivi-ristoranti ⚠️ QC-fatal: ['h2=2', 'no_table', 'no_faq'] (386s) — NON scritto

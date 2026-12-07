@@ -1,0 +1,17 @@
+🚀 Deep pSEO batch24 — qwen3:8b-q4_K_M — 7 candidati, genero finché non ne ho 5 OK
+   → preventivi-veterinari
+   → preventivi-concessionari-auto
+   → marketing-pasticcerie
+   → marketing-barbieri
+   → marketing-pizzerie
+   → fatturazione-agenzie
+   → pos-b-b
+  [1/7] preventivi-veterinari ✅ (741s, 868 parole, 6,279 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+  [2/7] preventivi-concessionari-auto ✅ (750s, 879 parole, 6,730 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+  [3/7] marketing-pasticcerie ✅ (868s, 1106 parole, 7,707 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+  [4/7] marketing-barbieri ✅ (690s, 869 parole, 6,433 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+  [5/7] marketing-pizzerie ✅ (750s, 963 parole, 7,015 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+
+📊 Deep pSEO batch24: 5 OK, 0 QC-fail, 0 overwrote (target 5)
+   → /home/impact/mch/seo-farm/content/settore (+ sync su /home/impact/mch/seo-farm/apps/seo-farm/content/settore)
+   → QC report: /home/impact/mch/seo-farm/logs/pseo_batch24_qc.json

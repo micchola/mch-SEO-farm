@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-07 19:05",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "preventivi-veterinari",
+      "status": "ok",
+      "seconds": 741.2,
+      "words": 868,
+      "chars": 6279,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "preventivi-concessionari-auto",
+      "status": "ok",
+      "seconds": 749.9,
+      "words": 879,
+      "chars": 6730,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "marketing-pasticcerie",
+      "status": "ok",
+      "seconds": 868.4,
+      "words": 1106,
+      "chars": 7707,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "marketing-barbieri",
+      "status": "ok",
+      "seconds": 690.0,
+      "words": 869,
+      "chars": 6433,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "marketing-pizzerie",
+      "status": "ok",
+      "seconds": 749.6,
+      "words": 963,
+      "chars": 7015,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

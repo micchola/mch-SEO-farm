@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-06 23:32",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "preventivi-bar",
+      "status": "ok",
+      "seconds": 795.5,
+      "words": 1052,
+      "chars": 7727,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "preventivi-artigiani",
+      "status": "ok",
+      "seconds": 750.6,
+      "words": 936,
+      "chars": 6609,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "preventivi-pmi",
+      "status": "ok",
+      "seconds": 734.7,
+      "words": 927,
+      "chars": 6698,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "pos-veterinari",
+      "status": "ok",
+      "seconds": 820.6,
+      "words": 987,
+      "chars": 7271,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "gestionale-concessionari-auto",
+      "status": "ok",
+      "seconds": 806.7,
+      "words": 974,
+      "chars": 6954,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-08 19:03",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "crm-artigiani",
+      "status": "ok",
+      "seconds": 728.4,
+      "words": 875,
+      "chars": 6209,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fatturazione-corsi-e-scuole",
+      "status": "ok",
+      "seconds": 792.3,
+      "words": 954,
+      "chars": 6761,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "email-marketing-pmi",
+      "status": "ok",
+      "seconds": 707.7,
+      "words": 875,
+      "chars": 6430,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "marketing-idraulici",
+      "status": "ok",
+      "seconds": 677.0,
+      "words": 827,
+      "chars": 6315,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "marketing-studi-medici",
+      "status": "ok",
+      "seconds": 751.8,
+      "words": 911,
+      "chars": 6976,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

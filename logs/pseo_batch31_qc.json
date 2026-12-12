@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-12 19:13",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "ecommerce-farmacie",
+      "status": "ok",
+      "seconds": 979.0,
+      "words": 1055,
+      "chars": 7898,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "ecommerce-palestre",
+      "status": "ok",
+      "seconds": 739.1,
+      "words": 907,
+      "chars": 6733,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "preventivi-barbieri",
+      "status": "ok",
+      "seconds": 846.7,
+      "words": 1030,
+      "chars": 7693,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "email-marketing-corsi-e-scuole",
+      "status": "ok",
+      "seconds": 906.4,
+      "words": 1034,
+      "chars": 7753,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fidelizzazione-artigiani",
+      "status": "ok",
+      "seconds": 756.6,
+      "words": 938,
+      "chars": 6855,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

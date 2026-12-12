@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-11 23:24",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "ecommerce-pizzerie",
+      "status": "ok",
+      "seconds": 770.3,
+      "words": 918,
+      "chars": 6792,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "ecommerce-ristoranti",
+      "status": "ok",
+      "seconds": 733.7,
+      "words": 914,
+      "chars": 6494,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "fidelizzazione-corsi-e-scuole",
+      "status": "ok",
+      "seconds": 688.5,
+      "words": 873,
+      "chars": 6200,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "email-marketing-artigiani",
+      "status": "ok",
+      "seconds": 740.8,
+      "words": 882,
+      "chars": 6827,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "preventivi-studi-commerciali",
+      "status": "ok",
+      "seconds": 835.1,
+      "words": 1016,
+      "chars": 7272,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

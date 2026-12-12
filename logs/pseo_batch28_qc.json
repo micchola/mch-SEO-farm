@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-09 23:20",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "marketing-bar",
+      "status": "ok",
+      "seconds": 718.5,
+      "words": 953,
+      "chars": 6778,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "marketing-estetisti",
+      "status": "ok",
+      "seconds": 807.4,
+      "words": 1006,
+      "chars": 7382,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "marketing-officine-auto",
+      "status": "ok",
+      "seconds": 656.7,
+      "words": 861,
+      "chars": 6315,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "marketing-studi-commerciali",
+      "status": "ok",
+      "seconds": 734.6,
+      "words": 957,
+      "chars": 6932,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "marketing-studi-legali",
+      "status": "ok",
+      "seconds": 703.8,
+      "words": 928,
+      "chars": 6396,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-11 19:06",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "marketing-pmi",
+      "status": "ok",
+      "seconds": 741.7,
+      "words": 973,
+      "chars": 7069,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "marketing-artigiani",
+      "status": "ok",
+      "seconds": 696.4,
+      "words": 890,
+      "chars": 6484,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "marketing-corsi-e-scuole",
+      "status": "ok",
+      "seconds": 742.1,
+      "words": 928,
+      "chars": 6523,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "marketing-fabbri",
+      "status": "ok",
+      "seconds": 682.9,
+      "words": 859,
+      "chars": 6260,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "marketing-fisioterapisti",
+      "status": "ok",
+      "seconds": 682.3,
+      "words": 873,
+      "chars": 6045,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

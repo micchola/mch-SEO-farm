@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-07T23:39:46.271738",
+  "model": "qwen3:8b-q4_K_M",
+  "candidates": [
+    "preventivi-palestre",
+    "preventivi-pasticcerie",
+    "marketing-ristoranti",
+    "marketing-agenzie-immobiliari",
+    "marketing-palestre"
+  ],
+  "generated": 5,
+  "ok": 0,
+  "weak": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "preventivi-palestre",
+      "status": "weak",
+      "time": 401.1,
+      "words": 579,
+      "has_square_brackets": true,
+      "software_count": 12,
+      "has_disclaimer": true,
+      "pass": false
+    },
+    {
+      "slug": "preventivi-pasticcerie",
+      "status": "weak",
+      "time": 443.3,
+      "words": 579,
+      "has_square_brackets": true,
+      "software_count": 15,
+      "has_disclaimer": true,
+      "pass": false
+    },
+    {
+      "slug": "marketing-ristoranti",
+      "status": "weak",
+      "time": 440.3,
+      "words": 559,
+      "has_square_brackets": true,
+      "software_count": 10,
+      "has_disclaimer": true,
+      "pass": false
+    },
+    {
+      "slug": "marketing-agenzie-immobiliari",
+      "status": "weak",
+      "time": 438.1,
+      "words": 609,
+      "has_square_brackets": true,
+      "software_count": 10,
+      "has_disclaimer": true,
+      "pass": false
+    },
+    {
+      "slug": "marketing-palestre",
+      "status": "weak",
+      "time": 434.0,
+      "words": 608,
+      "has_square_brackets": true,
+      "software_count": 12,
+      "has_disclaimer": true,
+      "pass": false
+    }
+  ]
+}

@@ -44,8 +44,8 @@ def norm_classifica(raw, punteggio):
     return 'D'
 
 # Directory / fonti NON primarie (fonte secondaria -> lead "da verificare")
-NON_PRIMARY = {'paginegialle.it', 'yelp.it', 'tripadvisor.it', 'trustpilot.com',
-               'facebook.com', 'instagram.com', 'openstreetmap.org', 'g.page'}
+NON_PRIMARY = {'paginegialle.it', 'paginegialle.com', 'yelp.it', 'tripadvisor.it', 'trustpilot.com',
+               'facebook.com', 'instagram.com', 'openstreetmap', 'openstreetmap.org', 'g.page'}
 
 
 def is_primary(lead):

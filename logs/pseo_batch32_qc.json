@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-12 23:19",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "ecommerce-estetisti",
+      "status": "ok",
+      "seconds": 734.3,
+      "words": 860,
+      "chars": 6397,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "ecommerce-parrucchieri",
+      "status": "ok",
+      "seconds": 772.4,
+      "words": 967,
+      "chars": 6805,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "ecommerce-fisioterapisti",
+      "status": "ok",
+      "seconds": 751.5,
+      "words": 941,
+      "chars": 6642,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "ecommerce-studi-medici",
+      "status": "ok",
+      "seconds": 722.8,
+      "words": 877,
+      "chars": 6513,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "ecommerce-veterinari",
+      "status": "ok",
+      "seconds": 722.8,
+      "words": 922,
+      "chars": 6574,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

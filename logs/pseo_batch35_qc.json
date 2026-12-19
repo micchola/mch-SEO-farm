@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-14 19:13",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "ecommerce-artigiani",
+      "status": "ok",
+      "seconds": 742.0,
+      "words": 865,
+      "chars": 6540,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "ecommerce-bar",
+      "status": "ok",
+      "seconds": 739.2,
+      "words": 916,
+      "chars": 6413,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "ecommerce-studi-legali",
+      "status": "ok",
+      "seconds": 835.3,
+      "words": 1021,
+      "chars": 7456,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "software-ristoranti",
+      "status": "ok",
+      "seconds": 913.2,
+      "words": 1131,
+      "chars": 7532,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "software-palestre",
+      "status": "ok",
+      "seconds": 768.6,
+      "words": 941,
+      "chars": 6872,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

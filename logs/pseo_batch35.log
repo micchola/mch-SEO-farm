@@ -1,0 +1,18 @@
+🚀 Deep pSEO batch35 — qwen3:8b-q4_K_M — 8 candidati, genero finché non ne ho 5 OK
+   → ecommerce-artigiani
+   → ecommerce-bar
+   → ecommerce-studi-legali
+   → software-ristoranti
+   → software-palestre
+   → preventivi-corsi-e-scuole
+   → email-marketing-fabbri
+   → email-marketing-fisioterapisti
+  [1/8] ecommerce-artigiani ✅ (742s, 865 parole, 6,540 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+  [2/8] ecommerce-bar ✅ (739s, 916 parole, 6,413 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+  [3/8] ecommerce-studi-legali ✅ (835s, 1021 parole, 7,456 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+  [4/8] software-ristoranti ✅ (913s, 1131 parole, 7,532 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+  [5/8] software-palestre ✅ (769s, 941 parole, 6,872 chars) ℹ️ QC-warn: ['placeholder [LINK'] — sync su apps/
+
+📊 Deep pSEO batch35: 5 OK, 0 QC-fail, 0 overwrote (target 5)
+   → /home/impact/mch/seo-farm/content/settore (+ sync su /home/impact/mch/seo-farm/apps/seo-farm/content/settore)
+   → QC report: /home/impact/mch/seo-farm/logs/pseo_batch35_qc.json

@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "pos-pmi",
+    "status": "ok",
+    "words": 988,
+    "seconds": 598,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "email-ristoranti",
+    "status": "ok",
+    "words": 950,
+    "seconds": 551,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "email-pmi",
+    "status": "ok",
+    "words": 854,
+    "seconds": 486,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "email-parrucchieri",
+    "status": "ok",
+    "words": 912,
+    "seconds": 535,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "booking-concessionari-auto",
+    "status": "ok",
+    "words": 822,
+    "seconds": 461,
+    "issues": [],
+    "overwrote": false
+  }
+]

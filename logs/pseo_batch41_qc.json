@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "email-bar",
+    "status": "ok",
+    "words": 888,
+    "seconds": 553,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "email-estetisti",
+    "status": "ok",
+    "words": 754,
+    "seconds": 443,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "email-farmacie",
+    "status": "ok",
+    "words": 848,
+    "seconds": 488,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "booking-artigiani",
+    "status": "ok",
+    "words": 755,
+    "seconds": 442,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "preventivi-corsi-e-scuole",
+    "status": "ok",
+    "words": 870,
+    "seconds": 506,
+    "issues": [],
+    "overwrote": false
+  }
+]

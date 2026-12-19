@@ -1,0 +1,344 @@
+=== MCH pSEO cron — dom 13 dic 2026, 02:00:23, CET ===
+🔧 Build dataset pSEO MCH...
+  → 20 tool seedati
+
+📡 Fetch OSS alternatives da GitHub...
+  ⏭️  Notion: già 230 alternative (skip)
+  ⏭️  Slack: già 220 alternative (skip)
+  ⏭️  Figma: già 205 alternative (skip)
+  ⏭️  Salesforce: già 205 alternative (skip)
+  ⏭️  HubSpot: già 200 alternative (skip)
+  ⏭️  Zendesk: già 180 alternative (skip)
+  ⏭️  Shopify: già 170 alternative (skip)
+  ⏭️  Mailchimp: già 145 alternative (skip)
+  ⏭️  Jira: già 120 alternative (skip)
+  ⏭️  Trello: già 95 alternative (skip)
+  ⏭️  Airtable: già 30 alternative (skip)
+  ⏭️  GitHub: già 25 alternative (skip)
+  ⏭️  Discord: già 25 alternative (skip)
+  ⏭️  Zoom: già 35 alternative (skip)
+  ⏭️  Canva: già 50 alternative (skip)
+  ⏭️  Asana: già 65 alternative (skip)
+  ⏭️  Monday.com: già 60 alternative (skip)
+  ⏭️  ClickUp: già 55 alternative (skip)
+  ⏭️  Webflow: già 75 alternative (skip)
+  ⏭️  WordPress: già 85 alternative (skip)
+  📊 OSS alternatives: 0 fetchati, 20 skip (già coperti)
+
+✅ Dataset ready → /home/impact/mch/seo-farm/packages/data/data.db
+Generando contenuti...
+🖊️  Generazione contenuti — modello: qwen2.5:3b
+   Ollama: http://127.0.0.1:11434
+
+📦 Nicchia OSS...
+  ⏭️  airtable: già esiste → skip
+  ⏭️  asana: già esiste → skip
+  ⏭️  canva: già esiste → skip
+  ⏭️  clickup: già esiste → skip
+  ⏭️  discord: già esiste → skip
+  ⏭️  figma: già esiste → skip
+  ⏭️  github: già esiste → skip
+  ⏭️  hubspot: già esiste → skip
+  ⏭️  jira: già esiste → skip
+  ⏭️  mailchimp: già esiste → skip
+  ⏭️  monday: già esiste → skip
+  ⏭️  notion: già esiste → skip
+  ⏭️  salesforce: già esiste → skip
+  ⏭️  shopify: già esiste → skip
+  ⏭️  slack: già esiste → skip
+  ⏭️  trello: già esiste → skip
+  ⏭️  webflow: già esiste → skip
+  ⏭️  wordpress: già esiste → skip
+  ⏭️  zendesk: già esiste → skip
+  ⏭️  zoom: già esiste → skip
+  📊 OSS: 0 nuovi, 20 già esistenti, 0 senza dati
+
+✅ Generazione completata
+🖊️  Generazione contenuti — modello: qwen2.5:3b
+   Ollama: http://127.0.0.1:11434
+
+🏢 Nicchia Settori...
+  → Generando: crm-ristoranti
+  ✅ /home/impact/mch/seo-farm/content/sector-software/crm-ristoranti.md
+  → Generando: pos-ristoranti
+  ✅ /home/impact/mch/seo-farm/content/sector-software/pos-ristoranti.md
+  → Generando: erp-ristoranti
+  ✅ /home/impact/mch/seo-farm/content/sector-software/erp-ristoranti.md
+  → Generando: email-marketing-ristoranti
+  ✅ /home/impact/mch/seo-farm/content/sector-software/email-marketing-ristoranti.md
+  → Generando: booking-ristoranti
+  ✅ /home/impact/mch/seo-farm/content/sector-software/booking-ristoranti.md
+
+✅ Generazione completata
+🖊️  Generazione contenuti — modello: qwen2.5:3b
+   Ollama: http://127.0.0.1:11434
+
+⚔️  Nicchia Confronti...
+
+✅ Generazione completata
+sitemap rigenerata: 222 URL → /home/impact/mch/seo-farm/apps/seo-farm/public/sitemap.xml (lastmod 2026-12-13)
+npm notice run mch-seo-farm@1.0.0 build
+npm notice run astro build
+02:26:31 [content] Syncing content
+02:26:31 [content] Synced content
+02:26:31 [types] Generated 41ms
+02:26:31 [build] output: "static"
+02:26:31 [build] mode: "static"
+02:26:31 [build] directory: /home/impact/mch/seo-farm/apps/seo-farm/dist/
+02:26:31 [build] Collecting build info...
+02:26:31 [build] ✓ Completed in 57ms.
+02:26:31 [build] Building static entrypoints...
+02:26:32 [vite] ✓ built in 722ms
+02:26:32 [build] ✓ Completed in 756ms.
+
+ generating static routes 
+02:26:32 ▶ src/pages/confronto/[slug].astro
+02:26:32 ▶ src/pages/index.astro
+02:26:32   └─ /index.html (+6ms) 
+02:26:32 ▶ src/pages/oss/[slug].astro
+02:26:32   ├─ /oss/airtable/index.html (+3ms) 
+02:26:32   ├─ /oss/asana/index.html (+1ms) 
+02:26:32   ├─ /oss/canva/index.html (+1ms) 
+02:26:32   ├─ /oss/clickup/index.html (+1ms) 
+02:26:32   ├─ /oss/discord/index.html (+1ms) 
+02:26:32   ├─ /oss/figma/index.html (+1ms) 
+02:26:32   ├─ /oss/github/index.html (+1ms) 
+02:26:32   ├─ /oss/hubspot/index.html (+1ms) 
+02:26:32   ├─ /oss/jira/index.html (+1ms) 
+02:26:32   ├─ /oss/mailchimp/index.html (+1ms) 
+02:26:32   ├─ /oss/monday/index.html (+1ms) 
+02:26:32   ├─ /oss/notion/index.html (+1ms) 
+02:26:32   ├─ /oss/salesforce/index.html (+1ms) 
+02:26:32   ├─ /oss/shopify/index.html (+1ms) 
+02:26:32   ├─ /oss/slack/index.html (+1ms) 
+02:26:32   ├─ /oss/trello/index.html (+1ms) 
+02:26:32   ├─ /oss/webflow/index.html (+1ms) 
+02:26:32   ├─ /oss/wordpress/index.html (+1ms) 
+02:26:32   ├─ /oss/zendesk/index.html (+1ms) 
+02:26:32   └─ /oss/zoom/index.html (+1ms) 
+02:26:32 ▶ src/pages/settore/[slug].astro
+02:26:32   ├─ /settore/booking-agenzie-immobiliari/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-bar/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-barbieri/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-estetisti/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-farmacie/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-fisioterapisti/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-idraulici/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-palestre/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-parrucchieri/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-pasticcerie/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-pizzerie/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-ristoranti/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-studi-commerciali/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-studi-dentistici/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-studi-legali/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-studi-medici/index.html (+1ms) 
+02:26:32   ├─ /settore/booking-veterinari/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-agenzie-immobiliari/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-artigiani/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-bar/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-barbieri/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-concessionari-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-corsi-e-scuole/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-ecommerce/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-estetisti/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-fabbri/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-farmacie/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-fisioterapisti/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-idraulici/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-officine-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-palestre/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-parrucchieri/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-pasticcerie/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-pizzerie/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-pmi/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-ristoranti/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-studi-commerciali/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-studi-dentistici/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-studi-legali/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-studi-medici/index.html (+1ms) 
+02:26:32   ├─ /settore/crm-veterinari/index.html (+1ms) 
+02:26:32   ├─ /settore/ecommerce-estetisti/index.html (+1ms) 
+02:26:32   ├─ /settore/ecommerce-farmacie/index.html (+1ms) 
+02:26:32   ├─ /settore/ecommerce-fisioterapisti/index.html (+1ms) 
+02:26:32   ├─ /settore/ecommerce-palestre/index.html (+1ms) 
+02:26:32   ├─ /settore/ecommerce-parrucchieri/index.html (+1ms) 
+02:26:32   ├─ /settore/ecommerce-pizzerie/index.html (+1ms) 
+02:26:32   ├─ /settore/ecommerce-pmi/index.html (+1ms) 
+02:26:32   ├─ /settore/ecommerce-ristoranti/index.html (+1ms) 
+02:26:32   ├─ /settore/ecommerce-studi-medici/index.html (+1ms) 
+02:26:32   ├─ /settore/ecommerce-veterinari/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-agenzie-immobiliari/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-artigiani/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-bar/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-barbieri/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-concessionari-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-corsi-e-scuole/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-estetisti/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-farmacie/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-idraulici/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-officine-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-palestre/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-parrucchieri/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-pasticcerie/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-pizzerie/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-pmi/index.html (+3ms) 
+02:26:32   ├─ /settore/email-marketing-ristoranti/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-studi-commerciali/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-studi-dentistici/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-studi-legali/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-studi-medici/index.html (+1ms) 
+02:26:32   ├─ /settore/email-marketing-veterinari/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-agenzie-immobiliari/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-artigiani/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-bar/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-barbieri/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-concessionari-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-corsi-e-scuole/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-estetisti/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-fabbri/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-farmacie/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-fisioterapisti/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-idraulici/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-officine-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-palestre/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-parrucchieri/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-pasticcerie/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-pizzerie/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-pmi/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-ristoranti/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-studi-commerciali/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-studi-dentistici/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-studi-legali/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-studi-medici/index.html (+1ms) 
+02:26:32   ├─ /settore/fatturazione-veterinari/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-agenzie-immobiliari/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-artigiani/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-bar/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-barbieri/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-concessionari-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-corsi-e-scuole/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-estetisti/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-farmacie/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-fisioterapisti/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-idraulici/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-officine-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-palestre/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-parrucchieri/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-pasticcerie/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-pizzerie/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-pmi/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-ristoranti/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-studi-commerciali/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-studi-dentistici/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-studi-legali/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-studi-medici/index.html (+1ms) 
+02:26:32   ├─ /settore/fidelizzazione-veterinari/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-agenzie-immobiliari/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-artigiani/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-bar/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-barbieri/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-concessionari-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-corsi-e-scuole/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-estetisti/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-fabbri/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-farmacie/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-fisioterapisti/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-idraulici/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-officine-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-palestre/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-parrucchieri/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-pasticcerie/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-pizzerie/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-pmi/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-ristoranti/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-studi-commerciali/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-studi-dentistici/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-studi-legali/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-studi-medici/index.html (+1ms) 
+02:26:32   ├─ /settore/gestionale-veterinari/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-agenzie-immobiliari/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-artigiani/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-automation-pmi/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-bar/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-barbieri/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-concessionari-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-corsi-e-scuole/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-estetisti/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-fabbri/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-farmacie/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-fisioterapisti/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-idraulici/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-officine-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-palestre/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-parrucchieri/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-pasticcerie/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-pizzerie/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-pmi/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-ristoranti/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-studi-commerciali/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-studi-dentistici/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-studi-legali/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-studi-medici/index.html (+1ms) 
+02:26:32   ├─ /settore/marketing-veterinari/index.html (+1ms) 
+02:26:32   ├─ /settore/pos-bar/index.html (+1ms) 
+02:26:32   ├─ /settore/pos-estetisti/index.html (+1ms) 
+02:26:32   ├─ /settore/pos-palestre/index.html (+1ms) 
+02:26:32   ├─ /settore/pos-parrucchieri/index.html (+1ms) 
+02:26:32   ├─ /settore/pos-pasticcerie/index.html (+1ms) 
+02:26:32   ├─ /settore/pos-pizzerie/index.html (+1ms) 
+02:26:32   ├─ /settore/pos-ristoranti/index.html (+1ms) 
+02:26:32   ├─ /settore/pos-studi-medici/index.html (+1ms) 
+02:26:32   ├─ /settore/pos-veterinari/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-agenzie-immobiliari/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-artigiani/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-bar/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-barbieri/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-concessionari-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-estetisti/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-fabbri/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-farmacie/index.html (+3ms) 
+02:26:32   ├─ /settore/preventivi-fisioterapisti/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-idraulici/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-officine-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-palestre/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-parrucchieri/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-pasticcerie/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-pizzerie/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-pmi/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-ristoranti/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-studi-commerciali/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-studi-dentistici/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-studi-legali/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-studi-medici/index.html (+1ms) 
+02:26:32   ├─ /settore/preventivi-veterinari/index.html (+1ms) 
+02:26:32   ├─ /settore/software-bnb/index.html (+1ms) 
+02:26:32   ├─ /settore/software-cassa-negozi/index.html (+1ms) 
+02:26:32   ├─ /settore/software-concessionari-auto/index.html (+1ms) 
+02:26:32   ├─ /settore/software-estetisti/index.html (+1ms) 
+02:26:32   ├─ /settore/software-idraulici/index.html (+1ms) 
+02:26:32   └─ /settore/software-preventivi-pmi/index.html (+1ms) 
+02:26:32 ✓ Completed in 217ms.
+
+02:26:32 [build] 222 page(s) built in 1.06s
+02:26:32 [build] Complete!
+[main ecc3defe] pSEO: content refresh 2026-12-13 02:26
+ 238 files changed, 2787 insertions(+), 1052 deletions(-)
+ create mode 100644 apps/seo-farm/content/settore/ecommerce-estetisti.md
+ create mode 100644 apps/seo-farm/content/settore/ecommerce-fisioterapisti.md
+ create mode 100644 apps/seo-farm/content/settore/ecommerce-parrucchieri.md
+ create mode 100644 apps/seo-farm/content/settore/ecommerce-studi-medici.md
+ create mode 100644 apps/seo-farm/content/settore/ecommerce-veterinari.md
+ create mode 100644 apps/seo-farm/dist/settore/ecommerce-estetisti/index.html
+ create mode 100644 apps/seo-farm/dist/settore/ecommerce-fisioterapisti/index.html
+ create mode 100644 apps/seo-farm/dist/settore/ecommerce-parrucchieri/index.html
+ create mode 100644 apps/seo-farm/dist/settore/ecommerce-studi-medici/index.html
+ create mode 100644 apps/seo-farm/dist/settore/ecommerce-veterinari/index.html
+ create mode 100644 content/settore/ecommerce-estetisti.md
+ create mode 100644 content/settore/ecommerce-fisioterapisti.md
+ create mode 100644 content/settore/ecommerce-parrucchieri.md
+ create mode 100644 content/settore/ecommerce-studi-medici.md
+ create mode 100644 content/settore/ecommerce-veterinari.md
+To https://github.com/micchola/mch-SEO-farm.git
+   fbdbaca7..ecc3defe  main -> main
+=== Cron completato — dom 13 dic 2026, 02:26:35, CET ===

@@ -112,8 +112,9 @@ def firecrawl_scrape(url):
         print(f"  Firecrawl key not found at {key_path}, skipping")
         return ""
     try:
-        payload = json.dumps({"url": url, "formats": ["markdown"], "onlyMainContent": True}).encode()
-        req = urllib.request.Request("https://api.firecrawl.dev/v1/scrape", data=payload,
+        payload = json.dumps({"url": url, "formats": ["markdown"], "onlyMainContent": False, "timeout": 60000}).encode()
+        # NB: v1/scrape deprecated da Firecrawl (410 ENDPOINT_REMOVED, 13/12) -> v2/scrape (stesso shape: success + data.markdown)
+        req = urllib.request.Request("https://api.firecrawl.dev/v2/scrape", data=payload,
             headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=30) as resp:
             data = json.loads(resp.read())
@@ -241,7 +242,7 @@ def main():
             print(f"  {kw}: {len(pg_leads)} PagineGialle leads")
         except Exception as e:
             print(f"  {kw}: Firecrawl error: {e}")
-        time.sleep(1)
+        time.sleep(4)
     
     # Filter exclusions
     all_leads = [l for l in all_leads if not any(ex.lower() in l.get("company_name", "").lower() for ex in excluded)]

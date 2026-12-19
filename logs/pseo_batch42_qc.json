@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "email-agenzie-immobiliari",
+    "status": "ok",
+    "words": 764,
+    "seconds": 488,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "email-officine-auto",
+    "status": "ok",
+    "words": 846,
+    "seconds": 484,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "pos-barbieri",
+    "status": "ok",
+    "words": 793,
+    "seconds": 449,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "booking-fabbri",
+    "status": "ok",
+    "words": 847,
+    "seconds": 511,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "booking-officine-auto",
+    "status": "ok",
+    "words": 935,
+    "seconds": 553,
+    "issues": [],
+    "overwrote": false
+  }
+]

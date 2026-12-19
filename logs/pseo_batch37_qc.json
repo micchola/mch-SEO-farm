@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "software-fisioterapisti",
+    "status": "ok",
+    "words": 939,
+    "seconds": 958,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "software-agenzie-immobiliari",
+    "status": "ok",
+    "words": 1051,
+    "seconds": 840,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "software-bar",
+    "status": "ok",
+    "words": 1167,
+    "seconds": 1000,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "software-studi-dentistici",
+    "status": "ok",
+    "words": 1061,
+    "seconds": 871,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "software-farmacie",
+    "status": "ok",
+    "words": 1115,
+    "seconds": 933,
+    "issues": [],
+    "overwrote": false
+  }
+]

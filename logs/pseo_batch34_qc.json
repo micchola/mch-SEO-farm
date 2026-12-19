@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-13 23:26",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "ecommerce-barbieri",
+      "status": "ok",
+      "seconds": 737.8,
+      "words": 953,
+      "chars": 6400,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "ecommerce-fabbri",
+      "status": "ok",
+      "seconds": 695.0,
+      "words": 930,
+      "chars": 6096,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "ecommerce-officine-auto",
+      "status": "ok",
+      "seconds": 720.8,
+      "words": 902,
+      "chars": 6303,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "ecommerce-concessionari-auto",
+      "status": "ok",
+      "seconds": 680.3,
+      "words": 861,
+      "chars": 6406,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "ecommerce-studi-dentistici",
+      "status": "ok",
+      "seconds": 699.3,
+      "words": 864,
+      "chars": 6442,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

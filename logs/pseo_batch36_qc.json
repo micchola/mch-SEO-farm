@@ -1,0 +1,64 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "generated": "2026-12-14 23:17",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "software-parrucchieri",
+      "status": "ok",
+      "seconds": 668.7,
+      "words": 806,
+      "chars": 5774,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "software-barbieri",
+      "status": "ok",
+      "seconds": 712.4,
+      "words": 870,
+      "chars": 6595,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "software-pizzerie",
+      "status": "ok",
+      "seconds": 700.2,
+      "words": 917,
+      "chars": 6092,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "software-veterinari",
+      "status": "ok",
+      "seconds": 690.1,
+      "words": 822,
+      "chars": 6188,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "software-studi-medici",
+      "status": "ok",
+      "seconds": 731.5,
+      "words": 876,
+      "chars": 6189,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    }
+  ]
+}

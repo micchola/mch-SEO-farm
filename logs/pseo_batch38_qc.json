@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "software-artigiani",
+    "status": "ok",
+    "words": 991,
+    "seconds": 936,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "software-corsi-e-scuole",
+    "status": "ok",
+    "words": 1286,
+    "seconds": 1097,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "software-fabbri",
+    "status": "ok",
+    "words": 1105,
+    "seconds": 977,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "software-officine-auto",
+    "status": "ok",
+    "words": 1245,
+    "seconds": 1012,
+    "issues": [],
+    "overwrote": false
+  },
+  {
+    "slug": "software-studi-legali",
+    "status": "ok",
+    "words": 986,
+    "seconds": 779,
+    "issues": [],
+    "overwrote": false
+  }
+]

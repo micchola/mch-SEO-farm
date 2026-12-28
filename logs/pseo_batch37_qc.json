@@ -1,42 +1,58 @@
-[
-  {
-    "slug": "software-fisioterapisti",
-    "status": "ok",
-    "words": 939,
-    "seconds": 958,
-    "issues": [],
-    "overwrote": false
-  },
-  {
-    "slug": "software-agenzie-immobiliari",
-    "status": "ok",
-    "words": 1051,
-    "seconds": 840,
-    "issues": [],
-    "overwrote": false
-  },
-  {
-    "slug": "software-bar",
-    "status": "ok",
-    "words": 1167,
-    "seconds": 1000,
-    "issues": [],
-    "overwrote": false
-  },
-  {
-    "slug": "software-studi-dentistici",
-    "status": "ok",
-    "words": 1061,
-    "seconds": 871,
-    "issues": [],
-    "overwrote": false
-  },
-  {
-    "slug": "software-farmacie",
-    "status": "ok",
-    "words": 1115,
-    "seconds": 933,
-    "issues": [],
-    "overwrote": false
-  }
-]
+{
+  "model": "qwen2.5:3b",
+  "generated": "2026-12-28 18:31",
+  "ok": 5,
+  "fail": 0,
+  "overwrote": 0,
+  "articles": [
+    {
+      "slug": "software-pmi",
+      "status": "ok",
+      "seconds": 358.6,
+      "words": 1155,
+      "chars": 7588,
+      "fatal": [],
+      "warns": [
+        "placeholder [LINK"
+      ]
+    },
+    {
+      "slug": "gestionale-carrozzerie",
+      "status": "ok",
+      "seconds": 293.1,
+      "words": 1026,
+      "chars": 6616,
+      "fatal": [],
+      "warns": [
+        "placeholder [Tool]"
+      ]
+    },
+    {
+      "slug": "crm-carrozzerie",
+      "status": "ok",
+      "seconds": 357.0,
+      "words": 1209,
+      "chars": 7932,
+      "fatal": [],
+      "warns": []
+    },
+    {
+      "slug": "fatturazione-carrozzerie",
+      "status": "ok",
+      "seconds": 362.2,
+      "words": 1147,
+      "chars": 7819,
+      "fatal": [],
+      "warns": []
+    },
+    {
+      "slug": "erp-carrozzerie",
+      "status": "ok",
+      "seconds": 362.4,
+      "words": 1334,
+      "chars": 8274,
+      "fatal": [],
+      "warns": []
+    }
+  ]
+}

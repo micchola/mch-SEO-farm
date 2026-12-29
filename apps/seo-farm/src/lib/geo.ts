@@ -55,7 +55,7 @@ function parseFaq(md: string): { q: string; a: string }[] {
 }
 
 export function buildGeoJsonLd({ type, slug, md, domain }: GeoInput): object[] {
-  const root = domain || "https://mch-seo-farm.vercel.app";
+  const root = domain || "https://mch-one.vercel.app";
   const out: object[] = [];
 
   out.push({

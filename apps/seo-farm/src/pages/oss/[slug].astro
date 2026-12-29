@@ -17,7 +17,7 @@ const { slug } = Astro.params;
 const md = fs.readFileSync(path.join(process.cwd(), `content/oss/${slug}.md`), 'utf-8');
 const title = md.split('\n').find(l => l.startsWith('# '))?.replace('# ', '') || slug;
 const body = md.replace(/^# .*\n/, '').trim();
-const domain = 'https://mch-seo-farm.vercel.app';
+const domain = 'https://mch-one.vercel.app';
 const jsonld = buildGeoJsonLd({ type: 'oss', slug, md, domain });
 ---
 <Base title={title} description={`Alternative open source a ${slug}: confronto, licenze, pros e contro.`} canonical={`${domain}/oss/${slug}`} jsonld={jsonld}>

@@ -17,7 +17,7 @@ const { slug } = Astro.params;
 const md = fs.readFileSync(path.join(process.cwd(), `content/confronto/${slug}.md`), 'utf-8');
 const title = md.split('\n').find(l => l.startsWith('# '))?.replace('# ', '') || slug;
 const body = md.replace(/^# .*\n/, '').trim();
-const domain = 'https://mch-seo-farm.vercel.app';
+const domain = 'https://mch-one.vercel.app';
 const jsonld = buildGeoJsonLd({ type: 'confronto', slug, md, domain });
 ---
 <Base title={title} description={`Confronto tra ${slug}: quale scegliere nel 2026? Analisi dettagliata.`} canonical={`${domain}/confronto/${slug}`} jsonld={jsonld}>

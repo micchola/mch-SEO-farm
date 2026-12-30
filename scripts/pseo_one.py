@@ -45,7 +45,8 @@ REQUISITI (rispetta TUTTI):
     with open("/tmp/_pseo_one_payload.json", "w") as f:
         json.dump(payload, f)
     t0 = time.time()
-    r = subprocess.run(["curl", "-s", "-m", "380", f"{OLLAMA}/api/generate",
+    PTO = os.environ.get("PSEO_TIMEOUT", "380")
+    r = subprocess.run(["curl", "-s", "-m", PTO, f"{OLLAMA}/api/generate",
                         "-d", open("/tmp/_pseo_one_payload.json").read()],
                        capture_output=True, text=True)
     try:

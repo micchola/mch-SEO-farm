@@ -189,11 +189,19 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
+    <loc>https://mch-one.vercel.app/settore/confronti-carrozzerie</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://mch-one.vercel.app/settore/confronti-commercialisti</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://mch-one.vercel.app/settore/confronti-dentisti</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://mch-one.vercel.app/settore/confronti-fisioterapisti</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
@@ -1101,6 +1109,14 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
+    <loc>https://mch-one.vercel.app/settore/oss-farmacie</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://mch-one.vercel.app/settore/oss-fisioterapisti</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://mch-one.vercel.app/settore/oss-idraulici</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -1118,6 +1134,10 @@
   </url>
   <url>
     <loc>https://mch-one.vercel.app/settore/oss-ristoranti</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://mch-one.vercel.app/settore/oss-veterinari</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
